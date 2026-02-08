@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.light-mode {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border-color: #444;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 20px;
+  color: #3498db;
+}
+
+.error-message {
+  padding: 12px;
+  background-color: #ffe6e6;
+  color: #c0392b;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border-left: 4px solid #c0392b;
+}
+
+body.dark-mode .error-message {
+  background-color: #3d2424;
+  border-left-color: #e74c3c;
+}
+
+.success-message {
+  padding: 12px;
+  background-color: #e6ffe6;
+  color: #27ae60;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border-left: 4px solid #27ae60;
+}
+
+body.dark-mode .success-message {
+  background-color: #243d24;
+  border-left-color: #2ecc71;
+}
+/* Hide progress bars and range inputs globally */
+input[type="range"] {
+  display: none !important;
+}
+
+progress {
+  display: none !important;
+}

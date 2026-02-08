@@ -1,0 +1,245 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.auth-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  animation: slideUp 0.5s ease;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.auth-box.register-box {
+  max-width: 500px;
+}
+
+body.dark-mode .auth-box {
+  background: #2a2a2a;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-box h1 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 20px;
+  color: #333;
+}
+
+.auth-box h3 {
+  text-align: left;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #667eea;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+body.dark-mode .auth-box h3 {
+  color: #7c8eff;
+  border-bottom-color: #444;
+}
+
+body.dark-mode .auth-box h2 {
+  color: #e0e0e0;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+body.dark-mode .form-group label {
+  color: #e0e0e0;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group select {
+  background-color: #1a1a1a;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.auth-box button {
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.auth-box button:hover:not(:disabled) {
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+  transform: translateY(-2px);
+}
+
+.auth-box button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+}
+
+body.dark-mode .auth-link {
+  color: #aaa;
+}
+
+.auth-link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+.error-message {
+  background-color: #fee;
+  border: 2px solid #fcc;
+  color: #c33;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  animation: slideDown 0.3s ease;
+}
+
+body.dark-mode .error-message {
+  background-color: #3a2222;
+  border-color: #744444;
+  color: #ff9999;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.file-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 2px dashed #667eea;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: all 0.3s;
+  user-select: none;
+}
+
+body.dark-mode .file-input-wrapper {
+  background-color: #1a1a1a;
+  border-color: #7c8eff;
+}
+
+.file-input-wrapper:hover {
+  border-color: #764ba2;
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+}
+
+body.dark-mode .file-input-wrapper:hover {
+  background-color: #2a2a2a;
+  box-shadow: 0 2px 8px rgba(124, 142, 255, 0.1);
+}
+
+.file-input-wrapper .file-name {
+  flex: 1;
+  padding: 0 10px;
+  color: #666;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+body.dark-mode .file-input-wrapper .file-name {
+  color: #bbb;
+}
+
+.file-input-wrapper::before {
+  content: '📄';
+  font-size: 20px;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #999;
+}
+
+body.dark-mode .form-group small {
+  color: #666;
+}
